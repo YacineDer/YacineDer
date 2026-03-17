@@ -5,9 +5,8 @@
 ---
 
 ## ✉️ Contact
-- 📧 Email: yacinederadra@outlook.fr  
-- 🌐 GitHub: https://github.com/YacineDer
-
+- 📧 Email: yacinederadra@outlook.fr
+  
 ---
 
 ## 🤝 Collaboration
